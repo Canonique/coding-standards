@@ -1,9 +1,10 @@
 <!-- SPDX-FileCopyrightText: 2026 Progmasoft <support@progmasoft.com> -->
+<!-- SPDX-FileCopyrightText: 2026 Canonique <contact@canonique.co> -->
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 
 # License
 
-Copyright 2026 Progmasoft.
+Copyright 2026 Progmasoft and 2026 Canonique.
 
 The text of Canonique Coding Standards, which adapts Progmasoft C/C++ Styles, is licensed under the
 [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0).
