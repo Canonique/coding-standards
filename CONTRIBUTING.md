@@ -5,7 +5,7 @@
 # Contributing
 
 Canonique Coding Standards changes when a rule turns out to be wrong, unclear or missing. Proposals are welcome from
-anyone, whether or not they work on a Progmasoft project.
+anyone, whether or not they work on a Canonique project.
 
 ## Proposing a change
 
@@ -22,7 +22,8 @@ about in every review. "Another style guide does it" is a starting point, not a 
 ## Writing the change
 
 - Keep the shape of the guidelines: a rule in bold that says what to do, then the reason, then an example when it helps.
-- Examples follow every rule of the guidelines, including formatting by the profile and the 80-column limit.
+- Examples follow every rule of their standard, including formatting by its profile and its column limit: 80 for CoreCXX,
+  100 for CoreC and GNUlikeC.
 - A change to `.clang-format` or `.clang-tidy` says which clang version it was tested with and what it changes in
   formatted code.
 - Write in US English, in the present tense and the active voice.

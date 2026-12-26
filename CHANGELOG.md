@@ -3,6 +3,12 @@
 
 # Changelog
 
+## Unreleased
+
+- `ADOPTING.md` covers all three standards and every language version; it told only how to adopt CoreCXX, had a short note
+  on CoreC and did not mention GNUlikeC. Its list of projects names Canonique/catch3 and Canonique/tazelish.
+- Examples and links name Canonique where they still named Progmasoft. No rule changes, so no code has to.
+
 ## 2026-12-21
 
 - Initial publication of **Canonique Coding Standards** (`Canonique/coding-standards`):

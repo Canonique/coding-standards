@@ -11,7 +11,7 @@ of thing a name is before they look it up; the words tell them what it is for.
 
 | Kind | Style | Example |
 | --- | --- | --- |
-| Namespace | `PascalCase` | `Progmasoft::Catch3::Runner` |
+| Namespace | `PascalCase` | `Canonique::Catch3::Runner` |
 | Class, struct, union, enum, concept, type alias | `PascalCase` | `ControlFlowGraph`, `using BlockId = std::uint32_t;` |
 | Template type parameter | `PascalCase` | `template<typename Value>` |
 | Function, member function, static member function | `PascalCase` | `AnalyzeLiveness`, `graph.BlockCount()`, `Rectangle::Create` |
@@ -63,8 +63,8 @@ pointee is the subject.
 ## 3.4 Namespaces
 
 A project's code lives under one root namespace named for the organization or the project, then one level per product
-and component: `Progmasoft::Catch3::Runner`. Use C++17 nested namespace definitions:
-`namespace Progmasoft::Catch3::Runner`.
+and component: `Canonique::Catch3::Runner`. Use C++17 nested namespace definitions:
+`namespace Canonique::Catch3::Runner`.
 
 Each component owns one namespace and every name in it. Two components do not add declarations to the same namespace.
 

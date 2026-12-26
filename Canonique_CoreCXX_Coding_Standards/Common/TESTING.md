@@ -24,7 +24,7 @@ bug. Tests are code: they follow these guidelines, they are reviewed, and a flak
   recorded seed, so a failure can be reproduced.
 - **Fast**: a unit test runs in milliseconds. A slow scenario is a separate, labeled test target.
 
-The guidelines do not prescribe a test framework. Catch2, [Catch3](https://github.com/Progmasoft/catch3), GoogleTest,
+The guidelines do not prescribe a test framework. Catch2, [Catch3](https://github.com/Canonique/catch3), GoogleTest,
 doctest and others all fit; choose one per project and use it everywhere in that project. The example below uses the
 Catch2-style API:
 
