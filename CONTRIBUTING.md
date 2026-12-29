@@ -32,4 +32,4 @@ about in every review. "Another style guide does it" is a starting point, not a 
 ## License of contributions
 
 By contributing you agree that your text is licensed under [CC BY 4.0](LICENSE.md) and that your configuration and code
-examples are dedicated to the public domain under [CC0 1.0](LICENSES/CC0-1.0.md), like the rest of the repository.
+examples are licensed under [0BSD](LICENSES/0BSD.md), like the rest of the repository.

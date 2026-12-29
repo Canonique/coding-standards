@@ -24,7 +24,7 @@ Each standard folder contains an `index.json` validated against
 ## License and Attribution
 
 The prose of these standards is licensed under **CC BY 4.0** (see [LICENSE.md](LICENSE.md)), and code samples are
-licensed under **CC0-1.0** (see [LICENSES/CC0-1.0.md](LICENSES/CC0-1.0.md)). Canonique's own contributions are also
+licensed under **0BSD** (see [LICENSES/0BSD.md](LICENSES/0BSD.md)). Canonique's own contributions are also
 covered by the Canonique Patent Grant 1.0 (see [PATENTS.md](PATENTS.md)).
 
 Portions of these standards are adapted from Progmasoft C/C++ Styles (Copyright © 2026 Progmasoft, CC BY 4.0).
