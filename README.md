@@ -13,7 +13,7 @@ The coding standards for Canonique C and C++ repositories.
 | Canonique GNUlikeC Coding Standards | [Canonique_GNUlikeC_Coding_Standards/](Canonique_GNUlikeC_Coding_Standards/) | C11, C99 | C11 |
 
 Each standard folder contains an `index.json` validated against
-`https://schemas.canonique.co/coding-standards-index.json`.
+`https://schemas.canonique.co/coding-standards/2026/12/index.json`.
 
 ## Adopting and Contributing
 

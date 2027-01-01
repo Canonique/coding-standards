@@ -1,5 +1,5 @@
 {
-  "$schema": "https://schemas.canonique.co/coding-standards-index.json",
+  "$schema": "https://schemas.canonique.co/coding-standards/2026/12/index.json",
   "title": "Canonique CoreCXX Coding Standards",
   "license": "CC-BY-4.0",
   "standards": [
